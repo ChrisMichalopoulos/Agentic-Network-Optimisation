@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "Agentic-Network-Optimisation: a multi-agent LLM framework for water distribution network design"
+abstract: >-
+  A multi-agent framework in which large language models translate an engineer's
+  natural-language requirements into formal constraints, steer multi-objective
+  pipe-sizing optimisation (NSGA-II with EPANET/EPyT), explain the trade-offs
+  between candidate designs, elicit preferences (AHP), select a design (TOPSIS)
+  and test its robustness under uncertain future conditions. All numerical work
+  is deterministic; every agent decision is recorded in an audit trail.
+authors:
+  - family-names: Michalopoulos
+    given-names: Christos
+  - family-names: Makropoulos
+    given-names: Christos
+  - family-names: Savić
+    given-names: Dragan
+version: 1.0.0
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/ChrisMichalopoulos/Agentic-Network-Optimisation"
+keywords:
+  - water distribution networks
+  - multi-agent systems
+  - large language models
+  - multi-objective optimisation
+
