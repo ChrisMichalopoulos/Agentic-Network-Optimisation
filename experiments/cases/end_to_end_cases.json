@@ -1,0 +1,12 @@
+[
+  {"id": "ee01_hanoi_direct", "network": "hanoi", "input": "Keep pressure at or above 30m at every node, treat 30m as the service target to meet as closely as possible across the network, and minimise cost.", "note": "Phrased to yield BOTH a hard pressure bound and a soft pressure target, i.e. a genuine bi-objective run (cost + pressure_deficit). The earlier phrasing ('...minimize cost') produced a hard bound only, so cost was the sole objective: a GA returning a ONE-solution front, leaving the explainability, preference and decision agents with nothing to compare and no robust design available to select."},
+  {"id": "ee02_hanoi_single", "network": "hanoi", "input": "Keep pressure above 30m at all nodes"},
+  {"id": "ee03_hanoi_symptom", "network": "hanoi", "input": "Customers in the north of the network complain about weak pressure."},
+  {"id": "ee04_hanoi_tight", "network": "hanoi", "input": "Keep pressure above 45m everywhere, minimize cost"},
+  {"id": "ee05_hanoi_loose", "network": "hanoi", "input": "Keep pressure above 20m everywhere, minimize cost"},
+  {"id": "ee06_balerma_direct", "network": "balerma", "input": "Keep pressure above 20m at all nodes, minimize cost"},
+  {"id": "ee07_balerma_tight", "network": "balerma", "input": "Keep pressure above 25m at all nodes, minimize cost"},
+  {"id": "ee08_balerma_symptom", "network": "balerma", "input": "Some areas of the network have low water pressure, please fix it."},
+  {"id": "ee09_hanoi_node", "network": "hanoi", "input": "Node 20 needs at least 35m of pressure, minimize cost"},
+  {"id": "ee10_balerma_single", "network": "balerma", "input": "Keep pressure above 20m everywhere"}
+]

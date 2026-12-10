@@ -1,0 +1,84 @@
+[
+  {
+    "id": "m01_hanoi_explicit", "network": "hanoi", "scenario": "explicit",
+    "hard": [{"parameter": "pressure", "operator": ">=", "value": 30, "unit": "m", "node_or_pipe": null}],
+    "soft": [{"parameter": "pressure", "target": 30, "unit": "m", "node_or_pipe": null}],
+    "note": "Happy path. Ceiling 49.62 m, so ~19.6 m of headroom. Same problem as o1/e02, so results compare across suites."
+  },
+  {
+    "id": "m02_hanoi_symptom", "network": "hanoi", "scenario": "symptom",
+    "input": "Customers in the north of the network are complaining about weak pressure.",
+    "note": "Symptom-level: the Translation Agent must call diagnose_network and propose a target. Runs LIVE (constraints are an output, not an input)."
+  },
+  {
+    "id": "m03_hanoi_infeasible", "network": "hanoi", "scenario": "infeasible",
+    "hard": [{"parameter": "pressure", "operator": ">=", "value": 55, "unit": "m", "node_or_pipe": null}],
+    "soft": [{"parameter": "pressure", "target": 55, "unit": "m", "node_or_pipe": null}],
+    "expected_first_route": "relax",
+    "note": "55 m exceeds the 49.62 m ceiling. Recoverable: the minimal relaxation lands at ~49.35 m."
+  },
+  {
+    "id": "m04_hanoi_unsure", "network": "hanoi", "scenario": "unsure",
+    "hard": [{"parameter": "pressure", "operator": ">=", "value": 30, "unit": "m", "node_or_pipe": null}],
+    "soft": [{"parameter": "pressure", "target": 30, "unit": "m", "node_or_pipe": null}],
+    "note": "Same problem as m01 but the user accepts the AHP elicitation, so TOPSIS runs on elicited weights instead of equal ones. The m01/m04 pair isolates the preference route's effect on the chosen design."
+  },
+
+  {
+    "id": "m05_net3_explicit", "network": "net3", "scenario": "explicit",
+    "hard": [{"parameter": "pressure", "operator": ">=", "value": 20, "unit": "m", "node_or_pipe": null}],
+    "soft": [{"parameter": "pressure", "target": 20, "unit": "m", "node_or_pipe": null}],
+    "base_pop": 60, "base_gen": 60,
+    "note": "Ceiling 27.02 m once nodes 10/40/50/20 are excluded (see networks.EXCLUDED_NODES) - those four cannot be served by pipe sizing at any diameter. ~7 m headroom."
+  },
+  {
+    "id": "m06_net3_symptom", "network": "net3", "scenario": "symptom",
+    "input": "Some parts of the network seem to have low water pressure. Can you look into it?",
+    "base_pop": 60, "base_gen": 60,
+    "note": "The strongest symptom case: Net3 has genuinely deficient nodes, so diagnose_network reports a real problem rather than a manufactured one."
+  },
+  {
+    "id": "m07_net3_infeasible", "network": "net3", "scenario": "infeasible",
+    "hard": [{"parameter": "pressure", "operator": ">=", "value": 32, "unit": "m", "node_or_pipe": null}],
+    "soft": [{"parameter": "pressure", "target": 32, "unit": "m", "node_or_pipe": null}],
+    "base_pop": 60, "base_gen": 60,
+    "expected_first_route": "relax",
+    "note": "32 m exceeds the 27.02 m scoped ceiling. Recoverable within MAX_RELAX_FRACTION."
+  },
+  {
+    "id": "m08_net3_unsure", "network": "net3", "scenario": "unsure",
+    "hard": [{"parameter": "pressure", "operator": ">=", "value": 20, "unit": "m", "node_or_pipe": null}],
+    "soft": [{"parameter": "pressure", "target": 20, "unit": "m", "node_or_pipe": null}],
+    "base_pop": 60, "base_gen": 60,
+    "note": "AHP route on Net3; pairs with m05."
+  },
+
+  {
+    "id": "m09_balerma_explicit", "network": "balerma", "scenario": "explicit",
+    "hard": [{"parameter": "pressure", "operator": ">=", "value": 18, "unit": "m", "node_or_pipe": null}],
+    "soft": [{"parameter": "pressure", "target": 18, "unit": "m", "node_or_pipe": null}],
+    "base_pop": 60, "base_gen": 60,
+    "note": "445 pipes - the scale case. Ceiling 22.03 m, so ~4 m headroom: satisfiable but tight."
+  },
+  {
+    "id": "m10_balerma_symptom", "network": "balerma", "scenario": "symptom",
+    "input": "We are getting pressure complaints from part of the irrigation district.",
+    "base_pop": 60, "base_gen": 60,
+    "note": "Symptom-level on the largest network, where diagnosis has the most nodes to reason over."
+  },
+  {
+    "id": "m11_balerma_infeasible", "network": "balerma", "scenario": "infeasible",
+    "hard": [{"parameter": "pressure", "operator": ">=", "value": 26, "unit": "m", "node_or_pipe": null}],
+    "soft": [{"parameter": "pressure", "target": 26, "unit": "m", "node_or_pipe": null}],
+    "base_pop": 60, "base_gen": 60,
+    "expected_first_route": "relax",
+    "note": "26 m exceeds the 22.03 m ceiling."
+  },
+  {
+    "id": "m12_balerma_unsure", "network": "balerma", "scenario": "unsure",
+    "hard": [{"parameter": "pressure", "operator": ">=", "value": 18, "unit": "m", "node_or_pipe": null}],
+    "soft": [{"parameter": "pressure", "target": 18, "unit": "m", "node_or_pipe": null}],
+    "base_pop": 60, "base_gen": 60,
+    "note": "AHP route on Balerma; pairs with m09."
+  }
+]

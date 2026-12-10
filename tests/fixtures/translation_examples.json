@@ -1,0 +1,102 @@
+[
+  {
+    "nl_input": "Keep pressure above 20m at all nodes, minimize energy consumption.",
+    "expected_hard_parameters": ["pressure"],
+    "expected_soft_parameters": ["energy_consumption"]
+  },
+  {
+    "nl_input": "Pressure must never drop below 25 meters anywhere in the network.",
+    "expected_hard_parameters": ["pressure"],
+    "expected_soft_parameters": []
+  },
+  {
+    "nl_input": "Minimize total cost while keeping velocity in pipes below 2 m/s.",
+    "expected_hard_parameters": ["velocity"],
+    "expected_soft_parameters": ["cost"]
+  },
+  {
+    "nl_input": "Velocity in every pipe should stay at or below 2 m/s.",
+    "expected_hard_parameters": ["velocity"],
+    "expected_soft_parameters": []
+  },
+  {
+    "nl_input": "Try to keep the head at node N1 close to 50 meters, but it's not critical.",
+    "expected_hard_parameters": [],
+    "expected_soft_parameters": ["head"]
+  },
+  {
+    "nl_input": "Reduce pump energy use as much as possible without violating a minimum pressure of 15m.",
+    "expected_hard_parameters": ["pressure"],
+    "expected_soft_parameters": ["energy_consumption"]
+  },
+  {
+    "nl_input": "Pipe velocities should not exceed 1.5 m/s, and minimize operational cost.",
+    "expected_hard_parameters": ["velocity"],
+    "expected_soft_parameters": ["cost"]
+  },
+  {
+    "nl_input": "We want to balance low cost and low energy use, both equally important.",
+    "expected_hard_parameters": [],
+    "expected_soft_parameters": ["cost", "energy_consumption"]
+  },
+  {
+    "nl_input": "Pressure at node J12 must be at least 30m, and velocity in pipe P5 must stay below 2 m/s.",
+    "expected_hard_parameters": ["pressure", "velocity"],
+    "expected_soft_parameters": []
+  },
+  {
+    "nl_input": "Minimize energy consumption, this is the only thing that matters.",
+    "expected_hard_parameters": [],
+    "expected_soft_parameters": ["energy_consumption"]
+  },
+  {
+    "nl_input": "Flow through pipe P5 should be at least 10 L/s.",
+    "expected_hard_parameters": ["flow"],
+    "expected_soft_parameters": []
+  },
+  {
+    "nl_input": "Keep all pressures above 18m and try to maximize flow through the main pipes.",
+    "expected_hard_parameters": ["pressure"],
+    "expected_soft_parameters": ["flow"]
+  },
+  {
+    "nl_input": "The network must maintain a minimum head of 40m at the reservoir node.",
+    "expected_hard_parameters": ["head"],
+    "expected_soft_parameters": []
+  },
+  {
+    "nl_input": "We care most about keeping costs down, but pressure should not fall below 20m anywhere.",
+    "expected_hard_parameters": ["pressure"],
+    "expected_soft_parameters": ["cost"]
+  },
+  {
+    "nl_input": "Velocity in all pipes must stay under 3 m/s at all times.",
+    "expected_hard_parameters": ["velocity"],
+    "expected_soft_parameters": []
+  },
+  {
+    "nl_input": "Minimize energy consumption and cost together, with energy being twice as important as cost.",
+    "expected_hard_parameters": [],
+    "expected_soft_parameters": ["energy_consumption", "cost"]
+  },
+  {
+    "nl_input": "Velocity should ideally be kept close to 1 m/s throughout the network.",
+    "expected_hard_parameters": [],
+    "expected_soft_parameters": ["velocity"]
+  },
+  {
+    "nl_input": "Ensure pressure stays between reasonable limits, at least 20m, while keeping pump energy as low as possible.",
+    "expected_hard_parameters": ["pressure"],
+    "expected_soft_parameters": ["energy_consumption"]
+  },
+  {
+    "nl_input": "Pipe P10 must carry no more than 50 L/s, minimize total network cost.",
+    "expected_hard_parameters": ["flow"],
+    "expected_soft_parameters": ["cost"]
+  },
+  {
+    "nl_input": "All nodes must have pressure of at least 20 meters and velocity in pipes must not exceed 2.5 m/s; minimize energy consumption.",
+    "expected_hard_parameters": ["pressure", "velocity"],
+    "expected_soft_parameters": ["energy_consumption"]
+  }
+]

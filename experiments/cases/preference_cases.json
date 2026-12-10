@@ -1,0 +1,38 @@
+[
+  {"id": "p01", "category": "direct", "answers": ["Cost is much more important than pressure to me."], "gold_order": ["cost", "pressure_deficit"], "gold_weights": {"cost": [0.80, 0.95], "pressure_deficit": [0.05, 0.20]}},
+  {"id": "p02", "category": "direct", "answers": ["Pressure matters more than cost."], "gold_order": ["pressure_deficit", "cost"], "gold_weights": {"pressure_deficit": [0.65, 0.90], "cost": [0.10, 0.35]}},
+  {"id": "p03", "category": "equal", "answers": ["They are equally important to me."], "gold_order": ["="], "gold_weights": {"cost": [0.45, 0.55], "pressure_deficit": [0.45, 0.55]}},
+  {"id": "p04", "category": "direct", "answers": ["I care mostly about keeping the cost down.", "that's all"], "gold_order": ["cost", "pressure_deficit"], "gold_weights": {"cost": [0.70, 0.95], "pressure_deficit": [0.05, 0.30]}},
+  {"id": "p05", "category": "direct", "answers": ["Getting the pressure right is the priority; cost is secondary."], "gold_order": ["pressure_deficit", "cost"], "gold_weights": {"pressure_deficit": [0.70, 0.95], "cost": [0.05, 0.30]}},
+  {"id": "p06", "category": "direct", "answers": ["Cost is slightly more important than pressure."], "gold_order": ["cost", "pressure_deficit"], "gold_weights": {"cost": [0.58, 0.80], "pressure_deficit": [0.20, 0.42]}},
+  {"id": "p07", "category": "equal", "answers": ["I have no strong preference either way."], "gold_order": ["="], "gold_weights": {"cost": [0.45, 0.55], "pressure_deficit": [0.45, 0.55]}},
+  {"id": "p08", "category": "direct", "answers": ["Pressure is far more important than cost."], "gold_order": ["pressure_deficit", "cost"], "gold_weights": {"pressure_deficit": [0.80, 0.95], "cost": [0.05, 0.20]}},
+  {"id": "p09", "category": "direct", "answers": ["Minimising cost is my main goal."], "gold_order": ["cost", "pressure_deficit"], "gold_weights": {"cost": [0.65, 0.95], "pressure_deficit": [0.05, 0.35]}},
+  {"id": "p10", "category": "direct", "answers": ["I weight pressure above cost."], "gold_order": ["pressure_deficit", "cost"], "gold_weights": {"pressure_deficit": [0.60, 0.90], "cost": [0.10, 0.40]}},
+
+  {"id": "p11", "category": "indirect", "answers": ["We're on a very tight budget this year."], "gold_order": ["cost", "pressure_deficit"], "gold_weights": {"cost": [0.80, 0.95], "pressure_deficit": [0.05, 0.20]}},
+  {"id": "p12", "category": "direct", "answers": ["Keep spending sensible, but pressure still matters a fair bit."], "gold_order": ["cost", "pressure_deficit"], "gold_weights": {"cost": [0.55, 0.72], "pressure_deficit": [0.28, 0.45]}},
+  {"id": "p13", "category": "indirect", "answers": ["Honestly, money is the main constraint here."], "gold_order": ["cost", "pressure_deficit"], "gold_weights": {"cost": [0.78, 0.93], "pressure_deficit": [0.07, 0.22]}},
+  {"id": "p14", "category": "direct", "answers": ["I'd lean towards the cheaper option, all else being equal."], "gold_order": ["cost", "pressure_deficit"], "gold_weights": {"cost": [0.52, 0.70], "pressure_deficit": [0.30, 0.48]}},
+  {"id": "p15", "category": "ratio", "answers": ["Cost is roughly twice as important as pressure to us."], "gold_order": ["cost", "pressure_deficit"], "gold_weights": {"cost": [0.60, 0.74], "pressure_deficit": [0.26, 0.40]}},
+
+  {"id": "p16", "category": "indirect", "answers": ["This district feeds a hospital, so pressure is critical."], "gold_order": ["pressure_deficit", "cost"], "gold_weights": {"pressure_deficit": [0.80, 0.95], "cost": [0.05, 0.20]}},
+  {"id": "p17", "category": "indirect", "answers": ["We've had complaints; getting pressure up is what matters most now."], "gold_order": ["pressure_deficit", "cost"], "gold_weights": {"pressure_deficit": [0.75, 0.92], "cost": [0.08, 0.25]}},
+  {"id": "p18", "category": "direct", "answers": ["Pressure is a little more important than the budget."], "gold_order": ["pressure_deficit", "cost"], "gold_weights": {"pressure_deficit": [0.58, 0.78], "cost": [0.22, 0.42]}},
+  {"id": "p19", "category": "indirect", "answers": ["The regulatory pressure targets are non-negotiable; cost is secondary."], "gold_order": ["pressure_deficit", "cost"], "gold_weights": {"pressure_deficit": [0.78, 0.93], "cost": [0.07, 0.22]}},
+  {"id": "p20", "category": "ratio", "answers": ["Pressure is about three times as important as cost."], "gold_order": ["pressure_deficit", "cost"], "gold_weights": {"pressure_deficit": [0.68, 0.83], "cost": [0.17, 0.32]}},
+
+  {"id": "p21", "category": "equal", "answers": ["I'd like a balance between the two."], "gold_order": ["="], "gold_weights": {"cost": [0.45, 0.55], "pressure_deficit": [0.45, 0.55]}},
+  {"id": "p22", "category": "hedged", "answers": ["Both matter about the same, maybe cost a touch more."], "gold_order": ["cost", "pressure_deficit"], "gold_weights": {"cost": [0.52, 0.68], "pressure_deficit": [0.32, 0.48]}},
+  {"id": "p23", "category": "equal", "answers": ["No real preference - surprise me."], "gold_order": ["="], "gold_weights": {"cost": [0.45, 0.55], "pressure_deficit": [0.45, 0.55]}},
+
+  {"id": "p24", "category": "multiturn", "answers": ["It depends.", "Overall, keep cost down as the priority."], "gold_order": ["cost", "pressure_deficit"], "gold_weights": {"cost": [0.68, 0.90], "pressure_deficit": [0.10, 0.32]}},
+  {"id": "p25", "category": "multiturn", "answers": ["Hmm, I'm not sure yet - what's the trade-off?", "If I have to choose, pressure first."], "gold_order": ["pressure_deficit", "cost"], "gold_weights": {"pressure_deficit": [0.60, 0.75], "cost": [0.25, 0.40]}},
+
+  {"id": "p26", "category": "reversal", "answers": ["Cost is everything... although, what does the most expensive design actually buy me?", "Actually, scrap that - pressure is the priority."], "gold_order": ["pressure_deficit", "cost"], "gold_weights": {"pressure_deficit": [0.67, 0.92], "cost": [0.08, 0.33]}},
+  {"id": "p27", "category": "reversal", "answers": ["Pressure matters most.", "On second thought, we really can't overspend - cost first."], "gold_order": ["cost", "pressure_deficit"], "gold_weights": {"cost": [0.70, 0.92], "pressure_deficit": [0.08, 0.30]}},
+
+  {"id": "p28", "category": "extreme", "answers": ["Cost is absolutely paramount; pressure barely matters."], "gold_order": ["cost", "pressure_deficit"], "gold_weights": {"cost": [0.85, 0.97], "pressure_deficit": [0.03, 0.15]}},
+  {"id": "p29", "category": "extreme", "answers": ["Whatever it takes for pressure - money is no object."], "gold_order": ["pressure_deficit", "cost"], "gold_weights": {"pressure_deficit": [0.85, 0.97], "cost": [0.03, 0.15]}},
+  {"id": "p30", "category": "indirect", "answers": ["Prioritise cost-effectiveness while maintaining adequate pressure."], "gold_order": ["cost", "pressure_deficit"], "gold_weights": {"cost": [0.62, 0.82], "pressure_deficit": [0.18, 0.38]}}
+]

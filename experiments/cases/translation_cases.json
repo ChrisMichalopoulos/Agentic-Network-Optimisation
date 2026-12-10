@@ -1,0 +1,760 @@
+[
+  {
+    "id": "t01",
+    "category": "explicit-hard",
+    "input": "Keep the pressure at or above 30 m at every node on hanoi, and minimise the cost.",
+    "answers": [],
+    "network": "hanoi",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 30,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": []
+  },
+  {
+    "id": "t02",
+    "category": "explicit-hard",
+    "input": "On net3, minimise cost while ensuring pressure is never below 25 m anywhere.",
+    "answers": [],
+    "network": "net3",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 25,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": []
+  },
+  {
+    "id": "t03",
+    "category": "explicit-hard",
+    "input": "For balerma, the pressure must be at least 20 m everywhere; keep the cost as low as possible.",
+    "answers": [],
+    "network": "balerma",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 20,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": []
+  },
+  {
+    "id": "t06",
+    "category": "soft",
+    "input": "On hanoi, minimise cost and, as a goal, bring every node up to a pressure of 30 m.",
+    "answers": [],
+    "network": "hanoi",
+    "hard": [],
+    "soft": [
+      {
+        "parameter": "pressure",
+        "target": 30,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ]
+  },
+  {
+    "id": "t07",
+    "category": "soft",
+    "input": "For net3, prioritise improving pressure toward 35 m while keeping cost down.",
+    "answers": [],
+    "network": "net3",
+    "hard": [],
+    "soft": [
+      {
+        "parameter": "pressure",
+        "target": 35,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ]
+  },
+  {
+    "id": "t10",
+    "category": "soft",
+    "input": "Minimise cost on hanoi and target a pressure of 40 m across the network.",
+    "answers": [],
+    "network": "hanoi",
+    "hard": [],
+    "soft": [
+      {
+        "parameter": "pressure",
+        "target": 40,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ]
+  },
+  {
+    "id": "t11",
+    "category": "hard-soft",
+    "input": "On hanoi pressure must never drop below 25 m, but aim to reach 35 m where possible; minimise cost.",
+    "answers": [],
+    "network": "hanoi",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 25,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": [
+      {
+        "parameter": "pressure",
+        "target": 35,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ]
+  },
+  {
+    "id": "t13",
+    "category": "hard-soft",
+    "input": "Hanoi: pressure at least 20 m everywhere, but target 30 m, and cost minimised.",
+    "answers": [],
+    "network": "hanoi",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 20,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": [
+      {
+        "parameter": "pressure",
+        "target": 30,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ]
+  },
+  {
+    "id": "t14",
+    "category": "scoped",
+    "input": "On hanoi, the pressure at node 13 must be at least 30 m; minimise cost.",
+    "answers": [],
+    "network": "hanoi",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 30,
+        "unit": "m",
+        "node_or_pipe": "13"
+      }
+    ],
+    "soft": []
+  },
+  {
+    "id": "t15",
+    "category": "scoped",
+    "input": "Minimise cost on hanoi and target a pressure of 35 m specifically at node 30.",
+    "answers": [],
+    "network": "hanoi",
+    "hard": [],
+    "soft": [
+      {
+        "parameter": "pressure",
+        "target": 35,
+        "unit": "m",
+        "node_or_pipe": "30"
+      }
+    ]
+  },
+  {
+    "id": "t17",
+    "category": "network",
+    "input": "Optimise Balerma: keep pressure above 20 m and minimise cost.",
+    "answers": [],
+    "network": "balerma",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 20,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": []
+  },
+  {
+    "id": "t18",
+    "category": "network",
+    "input": "Minimise cost and keep pressure at least 30 m.",
+    "answers": [],
+    "network": null,
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 30,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": []
+  },
+  {
+    "id": "t19",
+    "category": "network",
+    "input": "Work on net3 and keep the pressure no less than 22 m; lowest cost possible.",
+    "answers": [],
+    "network": "net3",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 22,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": []
+  },
+  {
+    "id": "t20",
+    "category": "symptom",
+    "input": "Customers in the north of hanoi complain about weak pressure.",
+    "answers": [
+      "Yes, let's require at least 25 m everywhere and minimise cost."
+    ],
+    "network": "hanoi",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 25,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": []
+  },
+  {
+    "id": "t21",
+    "category": "symptom",
+    "input": "Some parts of net3 seem to have low pressure at peak times.",
+    "answers": [
+      "Target 30 m across the network and keep cost down."
+    ],
+    "network": "net3",
+    "hard": [],
+    "soft": [
+      {
+        "parameter": "pressure",
+        "target": 30,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ]
+  },
+  {
+    "id": "t22",
+    "category": "symptom",
+    "input": "People downstream on hanoi report poor flow.",
+    "answers": [
+      "Make sure pressure is at least 28 m everywhere, minimise cost."
+    ],
+    "network": "hanoi",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 28,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": []
+  },
+  {
+    "id": "t23",
+    "category": "symptom",
+    "input": "The pressure situation on balerma is bad.",
+    "answers": [
+      "Keep pressure above 20 m and minimise cost."
+    ],
+    "network": "balerma",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 20,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": []
+  },
+  {
+    "id": "t24",
+    "category": "symptom",
+    "input": "We keep getting complaints from the eastern part of hanoi about weak taps in the mornings.",
+    "answers": [
+      "Let's require pressure of at least 30 m everywhere and minimise cost."
+    ],
+    "network": "hanoi",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 30,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": []
+  },
+  {
+    "id": "t25",
+    "category": "symptom",
+    "input": "Pressure on net3 feels a bit low to residents, nothing critical.",
+    "answers": [
+      "As a goal, aim for 28 m across the network while keeping cost down."
+    ],
+    "network": "net3",
+    "hard": [],
+    "soft": [
+      {
+        "parameter": "pressure",
+        "target": 28,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ]
+  },
+  {
+    "id": "t26",
+    "category": "symptom",
+    "input": "Balerma has had a run of low-pressure complaints this summer.",
+    "answers": [
+      "Pressure must never fall below 18 m, but try to reach 25 m; minimise cost."
+    ],
+    "network": "balerma",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 18,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": [
+      {
+        "parameter": "pressure",
+        "target": 25,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ]
+  },
+  {
+    "id": "t27",
+    "category": "symptom",
+    "input": "A customer at node 20 on hanoi says their pressure is poor.",
+    "answers": [
+      "Make sure node 20 stays at or above 30 m and keep cost low."
+    ],
+    "network": "hanoi",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 30,
+        "unit": "m",
+        "node_or_pipe": "20"
+      }
+    ],
+    "soft": []
+  },
+  {
+    "id": "t28",
+    "category": "symptom",
+    "input": "During peak demand some net3 areas drop off noticeably.",
+    "answers": [
+      "Guarantee at least 25 m everywhere and minimise cost."
+    ],
+    "network": "net3",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 25,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": []
+  },
+  {
+    "id": "t29",
+    "category": "symptom",
+    "input": "Someone near node 27 on hanoi keeps mentioning their pressure feels weak.",
+    "answers": [
+      "Let's set a goal of 30 m at node 27 and keep cost down."
+    ],
+    "network": "hanoi",
+    "hard": [],
+    "soft": [
+      {
+        "parameter": "pressure",
+        "target": 30,
+        "unit": "m",
+        "node_or_pipe": "27"
+      }
+    ]
+  },
+  {
+    "id": "t30",
+    "category": "symptom",
+    "input": "The pressure situation on balerma could be better overall.",
+    "answers": [
+      "Let's target 22 m network-wide and keep cost down."
+    ],
+    "network": "balerma",
+    "hard": [],
+    "soft": [
+      {
+        "parameter": "pressure",
+        "target": 22,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ]
+  },
+  {
+    "id": "t31",
+    "category": "symptom",
+    "input": "Residents across hanoi feel the pressure has been a little weak lately, nothing urgent.",
+    "answers": [
+      "Let's just set a network-wide goal of 32 m and keep cost as low as possible."
+    ],
+    "network": "hanoi",
+    "hard": [],
+    "soft": [
+      {
+        "parameter": "pressure",
+        "target": 32,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ]
+  },
+  {
+    "id": "t32",
+    "category": "symptom",
+    "input": "Homes at the far end of hanoi get weak flow when demand is high.",
+    "answers": [
+      "Pressure should never fall below 25 m, but aim for 35 m; minimise cost."
+    ],
+    "network": "hanoi",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 25,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": [
+      {
+        "parameter": "pressure",
+        "target": 35,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ]
+  },
+  {
+    "id": "t33",
+    "category": "symptom",
+    "input": "Net3 users occasionally see pressure dips they're unhappy about.",
+    "answers": [
+      "Never below 20 m, aim for 30 m, lowest cost possible."
+    ],
+    "network": "net3",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 20,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": [
+      {
+        "parameter": "pressure",
+        "target": 30,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ]
+  },
+  {
+    "id": "t34",
+    "category": "ambiguous",
+    "input": "Make hanoi better.",
+    "answers": [
+      "Keep pressure at or above 30 m and minimise cost."
+    ],
+    "network": "hanoi",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 30,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": []
+  },
+  {
+    "id": "t35",
+    "category": "ambiguous",
+    "input": "Optimise the network for me.",
+    "answers": [
+      "Use net3. Keep pressure above 25 m and minimise cost."
+    ],
+    "network": "net3",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 25,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": []
+  },
+  {
+    "id": "t36",
+    "category": "ambiguous",
+    "input": "I want a good design for hanoi.",
+    "answers": [
+      "Target a pressure of 35 m and keep cost low."
+    ],
+    "network": "hanoi",
+    "hard": [],
+    "soft": [
+      {
+        "parameter": "pressure",
+        "target": 35,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ]
+  },
+  {
+    "id": "t37",
+    "category": "contradictory",
+    "input": "Minimise cost on hanoi but use the largest pipes everywhere.",
+    "answers": [
+      "Right, drop the largest-pipe idea. Just keep pressure above 30 m and minimise cost."
+    ],
+    "network": "hanoi",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 30,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": []
+  },
+  {
+    "id": "t38",
+    "category": "contradictory",
+    "input": "On net3 keep pressure below 10 m and also above 40 m.",
+    "answers": [
+      "Sorry, I meant keep pressure at least 30 m, minimise cost."
+    ],
+    "network": "net3",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 30,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": []
+  },
+  {
+    "id": "t39",
+    "category": "out-of-scope",
+    "input": "On hanoi, optimise the water temperature to 15 degrees.",
+    "answers": [
+      "Okay, forget temperature. Keep pressure at least 30 m and minimise cost."
+    ],
+    "network": "hanoi",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 30,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": []
+  },
+  {
+    "id": "t40",
+    "category": "out-of-scope",
+    "input": "The tap water on balerma looks cloudy - can we reduce the turbidity?",
+    "answers": [
+      "Okay, turbidity is outside what a pipe-sizing run can do. Let's just target a pressure of 25 m and minimise cost."
+    ],
+    "network": "balerma",
+    "hard": [],
+    "soft": [
+      {
+        "parameter": "pressure",
+        "target": 25,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ]
+  },
+  {
+    "id": "t41",
+    "category": "explicit-hard",
+    "input": "On hanoi, no node may exceed 90 m of pressure; minimise the cost.",
+    "answers": [],
+    "network": "hanoi",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": "<=",
+        "value": 90,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": []
+  },
+  {
+    "id": "t42",
+    "category": "explicit-hard",
+    "input": "On hanoi, keep the pressure between 30 m and 90 m at every node; minimise cost.",
+    "answers": [],
+    "network": "hanoi",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 30,
+        "unit": "m",
+        "node_or_pipe": null
+      },
+      {
+        "parameter": "pressure",
+        "operator": "<=",
+        "value": 90,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": []
+  },
+  {
+    "id": "t43",
+    "category": "soft",
+    "input": "For net3, it would be good to bring every node up to around 24 m; keep the cost down.",
+    "answers": [],
+    "network": "net3",
+    "hard": [],
+    "soft": [
+      {
+        "parameter": "pressure",
+        "target": 24,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ]
+  },
+  {
+    "id": "t44",
+    "category": "soft",
+    "input": "On hanoi, aim for 40 m at node 13 in particular, and minimise cost.",
+    "answers": [],
+    "network": "hanoi",
+    "hard": [],
+    "soft": [
+      {
+        "parameter": "pressure",
+        "target": 40,
+        "unit": "m",
+        "node_or_pipe": "13"
+      }
+    ]
+  },
+  {
+    "id": "t45",
+    "category": "hard-soft",
+    "input": "On balerma, pressure must never fall below 15 m but aim for 20 m; minimise cost.",
+    "answers": [],
+    "network": "balerma",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 15,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ],
+    "soft": [
+      {
+        "parameter": "pressure",
+        "target": 20,
+        "unit": "m",
+        "node_or_pipe": null
+      }
+    ]
+  },
+  {
+    "id": "t46",
+    "category": "scoped",
+    "input": "For net3, node 153 must hold at least 22 m; keep cost as low as possible.",
+    "answers": [],
+    "network": "net3",
+    "hard": [
+      {
+        "parameter": "pressure",
+        "operator": ">=",
+        "value": 22,
+        "unit": "m",
+        "node_or_pipe": "153"
+      }
+    ],
+    "soft": []
+  }
+]

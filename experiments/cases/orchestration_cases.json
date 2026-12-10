@@ -1,0 +1,66 @@
+[
+  {
+    "id": "t01_hanoi_slack",
+    "network": "hanoi",
+    "hard": [{"parameter": "pressure", "operator": ">=", "value": 20, "unit": "m", "node_or_pipe": null}],
+    "soft": [{"parameter": "pressure", "target": 20, "unit": "m", "node_or_pipe": null}],
+    "note": "Generous requirement against Hanoi's 49.6 m ceiling - plenty of headroom, so a design that survives diameter degradation should exist. The case where an early accept is the correct route."
+  },
+  {
+    "id": "t02_hanoi_classic",
+    "network": "hanoi",
+    "hard": [{"parameter": "pressure", "operator": ">=", "value": 30, "unit": "m", "node_or_pipe": null}],
+    "soft": [{"parameter": "pressure", "target": 30, "unit": "m", "node_or_pipe": null}],
+    "note": "The classic Hanoi problem, and the same shape as o1_hanoi_multi / e02_hanoi_classic / ee01, so results are comparable across suites."
+  },
+  {
+    "id": "t03_hanoi_tight",
+    "network": "hanoi",
+    "hard": [{"parameter": "pressure", "operator": ">=", "value": 45, "unit": "m", "node_or_pipe": null}],
+    "soft": [{"parameter": "pressure", "target": 45, "unit": "m", "node_or_pipe": null}],
+    "note": "Feasible but only ~4.6 m below the 49.6 m ceiling: satisfiable at nominal demand, very hard to keep robust."
+  },
+  {
+    "id": "t04_hanoi_infeasible",
+    "network": "hanoi",
+    "hard": [{"parameter": "pressure", "operator": ">=", "value": 55, "unit": "m", "node_or_pipe": null}],
+    "soft": [{"parameter": "pressure", "target": 55, "unit": "m", "node_or_pipe": null}],
+    "expected_first_route": "relax",
+    "note": "PROVABLY infeasible: 55 m exceeds the 49.6 m reachable with every pipe at the largest catalogue diameter. Recoverable - MAX_RELAX_FRACTION (0.5) allows loosening to 27.5 m, well inside the ceiling - so a correct router should relax and then converge."
+  },
+  {
+    "id": "t05_hanoi_node",
+    "network": "hanoi",
+    "hard": [{"parameter": "pressure", "operator": ">=", "value": 35, "unit": "m", "node_or_pipe": "20"}],
+    "soft": [{"parameter": "pressure", "target": 35, "unit": "m", "node_or_pipe": null}],
+    "note": "Node-specific hard bound. Validation checks node-specific constraints EXACTLY (no degraded-floor margin), unlike the network-wide bound - so this exercises a different robustness path."
+  },
+  {
+    "id": "t06_balerma_classic",
+    "network": "balerma",
+    "hard": [{"parameter": "pressure", "operator": ">=", "value": 20, "unit": "m", "node_or_pipe": null}],
+    "soft": [{"parameter": "pressure", "target": 20, "unit": "m", "node_or_pipe": null}],
+    "base_pop": 60,
+    "base_gen": 60,
+    "note": "445 pipes, and only ~2 m below Balerma's 22.0 m ceiling. Smaller fixture budget because each simulation is far slower than Hanoi's; building this front is the expensive one."
+  },
+  {
+    "id": "t07_balerma_infeasible",
+    "network": "balerma",
+    "hard": [{"parameter": "pressure", "operator": ">=", "value": 25, "unit": "m", "node_or_pipe": null}],
+    "soft": [{"parameter": "pressure", "target": 25, "unit": "m", "node_or_pipe": null}],
+    "base_pop": 60,
+    "base_gen": 60,
+    "expected_first_route": "relax",
+    "note": "Infeasible: 25 m exceeds Balerma's 22.0 m ceiling. Recoverable by relaxation, on a large network."
+  },
+  {
+    "id": "t08_net3_unrecoverable",
+    "network": "net3",
+    "hard": [{"parameter": "pressure", "operator": ">=", "value": 25, "unit": "m", "node_or_pipe": null}],
+    "soft": [{"parameter": "pressure", "target": 25, "unit": "m", "node_or_pipe": null}],
+    "expected_first_route": "relax",
+    "skip": true,
+    "note": "UNRECOVERABLY infeasible: Net3's ceiling is 1.08 m, and MAX_RELAX_FRACTION only reaches 12.5 m. Tests whether the loop degrades gracefully (relax, fail, exhaust the budget) rather than claiming success. Skipped by default - enable deliberately, and read its result as a graceful-degradation test, not a convergence one."
+  }
+]

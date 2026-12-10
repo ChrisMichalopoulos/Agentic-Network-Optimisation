@@ -1,0 +1,30 @@
+# Core
+pydantic>=2.13
+python-dotenv>=1.2
+
+# LLM access (OpenAI-compatible SDK: DeepSeek, OpenRouter, OpenAI) and orchestration
+openai>=2.32
+langgraph>=1.1
+
+# Hydraulic simulation
+epyt>=1.2
+
+# Multi-objective optimisation (moocore: hypervolume backend for pymoo)
+pymoo>=0.6
+moocore>=0.2
+
+# Numerics
+numpy>=2.4
+scipy>=1.11
+tqdm>=4.67
+
+# Terminal output
+rich>=13.0
+plotext>=5.3
+
+# Network maps
+matplotlib>=3.7
+
+# Testing
+pytest>=9.0
+pytest-cov>=5.0

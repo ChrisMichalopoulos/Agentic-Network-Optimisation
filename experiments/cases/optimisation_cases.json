@@ -1,0 +1,7 @@
+[
+  {"id": "o1_hanoi_multi", "network": "hanoi", "hard": [{"parameter": "pressure", "operator": ">=", "value": 30, "unit": "m", "node_or_pipe": null}], "soft": [{"parameter": "pressure", "target": 30, "unit": "m", "node_or_pipe": null}], "reference": {"pop_size": 200, "n_gen": 400}},
+  {"id": "o2_net3_multi","network": "net3","hard": [{"parameter": "pressure", "operator": ">=", "value": 25, "unit": "m", "node_or_pipe": null}], "soft": [{"parameter": "pressure", "target": 25, "unit": "m", "node_or_pipe": null}], "reference": {"pop_size": 400, "n_gen": 400}},
+  {"id": "o3_hanoi_single", "network": "hanoi", "hard": [{"parameter": "pressure", "operator": ">=", "value": 30, "unit": "m", "node_or_pipe": null}], "soft": [], "reference": {"pop_size": 200, "n_gen": 200}, "published_optimum": 6081087, "note": "classic Hanoi least-cost design (pressure >= 30 m). Optimum valid only if the diameter/cost catalogue matches the Fujiwara benchmark."},
+  {"id": "o4_hanoi_hard_target","network": "hanoi", "hard": [{"parameter": "pressure", "operator": ">=", "value": 40, "unit": "m", "node_or_pipe": null}], "soft": [{"parameter": "pressure", "target": 40, "unit": "m", "node_or_pipe": null}], "reference": {"pop_size": 200, "n_gen": 400}},
+  {"id": "o5_balerma_multi", "network": "balerma", "hard": [{"parameter": "pressure", "operator": ">=", "value": 20, "unit": "m", "node_or_pipe": null}], "soft": [{"parameter": "pressure", "target": 20, "unit": "m", "node_or_pipe": null}], "reference": {"pop_size": 500, "n_gen": 400}}
+]

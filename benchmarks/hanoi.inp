@@ -1,0 +1,225 @@
+[TITLE]
+hanoi -- Bragalli, D'Ambrosio, Lee, Lodi, Toth (2008)
+
+[JUNCTIONS]
+;ID              	Elev        	Demand      	Pattern         
+ 2               	0.00        	247.22      	                	; 
+ 3               	0.00        	236.11      	                	; 
+ 4               	0.00        	36.11       	                	; 
+ 5               	0.00        	201.39      	                	; 
+ 6               	0.00        	279.17      	                	; 
+ 7               	0.00        	375.00      	                	; 
+ 8               	0.00        	152.78      	                	; 
+ 9               	0.00        	145.83      	                	; 
+ 10              	0.00        	145.83      	                	; 
+ 11              	0.00        	138.89      	                	; 
+ 12              	0.00        	155.56      	                	; 
+ 13              	0.00        	261.11      	                	; 
+ 14              	0.00        	170.83      	                	; 
+ 15              	0.00        	77.78       	                	; 
+ 16              	0.00        	86.11       	                	; 
+ 17              	0.00        	240.28      	                	; 
+ 18              	0.00        	373.61      	                	; 
+ 19              	0.00        	16.67       	                	; 
+ 20              	0.00        	354.17      	                	; 
+ 21              	0.00        	258.33      	                	; 
+ 22              	0.00        	134.72      	                	; 
+ 23              	0.00        	290.28      	                	; 
+ 24              	0.00        	227.78      	                	; 
+ 25              	0.00        	47.22       	                	; 
+ 26              	0.00        	250.00      	                	; 
+ 27              	0.00        	102.78      	                	; 
+ 28              	0.00        	80.56       	                	; 
+ 29              	0.00        	100.00      	                	; 
+ 30              	0.00        	100.00      	                	; 
+ 31              	0.00        	29.17       	                	; 
+ 32              	0.00        	223.61      	                	; 
+
+[RESERVOIRS]
+;ID              	Head        	Pattern         
+ 1               	100.00      	                	; 
+
+[TANKS]
+;ID              	Elevation   	InitLevel   	MinLevel    	MaxLevel    	Diameter    	MinVol      	VolCurve        	Overflow
+
+[PIPES]
+;ID              	Node1           	Node2           	Length      	Diameter    	Roughness   	MinorLoss   	Status
+ 1               	1               	2               	100.00      	1016.00     	130.00      	0.00        	Open  	; 
+ 2               	2               	3               	1350.00     	1016.00     	130.00      	0.00        	Open  	; 
+ 3               	3               	4               	900.00      	1016.00     	130.00      	0.00        	Open  	; 
+ 4               	4               	5               	1150.00     	1016.00     	130.00      	0.00        	Open  	; 
+ 5               	5               	6               	1450.00     	1016.00     	130.00      	0.00        	Open  	; 
+ 6               	6               	7               	450.00      	1016.00     	130.00      	0.00        	Open  	; 
+ 7               	7               	8               	850.00      	1016.00     	130.00      	0.00        	Open  	; 
+ 8               	8               	9               	850.00      	1016.00     	130.00      	0.00        	Open  	; 
+ 9               	9               	10              	800.00      	1016.00     	130.00      	0.00        	Open  	; 
+ 10              	10              	11              	950.00      	762.00      	130.00      	0.00        	Open  	; 
+ 11              	11              	12              	1200.00     	609.60      	130.00      	0.00        	Open  	; 
+ 12              	12              	13              	3500.00     	609.60      	130.00      	0.00        	Open  	; 
+ 13              	10              	14              	800.00      	508.00      	130.00      	0.00        	Open  	; 
+ 14              	14              	15              	500.00      	304.80      	130.00      	0.00        	Open  	; 
+ 15              	15              	16              	550.00      	304.80      	130.00      	0.00        	Open  	; 
+ 16              	16              	17              	2730.00     	304.80      	130.00      	0.00        	Open  	; 
+ 17              	17              	18              	1750.00     	508.00      	130.00      	0.00        	Open  	; 
+ 18              	18              	19              	800.00      	508.00      	130.00      	0.00        	Open  	; 
+ 19              	19              	3               	400.00      	609.60      	130.00      	0.00        	Open  	; 
+ 20              	3               	20              	2200.00     	1016.00     	130.00      	0.00        	Open  	; 
+ 21              	20              	21              	1500.00     	508.00      	130.00      	0.00        	Open  	; 
+ 22              	21              	22              	500.00      	304.80      	130.00      	0.00        	Open  	; 
+ 23              	20              	23              	2650.00     	1016.00     	130.00      	0.00        	Open  	; 
+ 24              	23              	24              	1230.00     	762.00      	130.00      	0.00        	Open  	; 
+ 25              	24              	25              	1300.00     	762.00      	130.00      	0.00        	Open  	; 
+ 26              	25              	26              	850.00      	508.00      	130.00      	0.00        	Open  	; 
+ 27              	26              	27              	300.00      	304.80      	130.00      	0.00        	Open  	; 
+ 28              	27              	16              	750.00      	304.80      	130.00      	0.00        	Open  	; 
+ 29              	23              	28              	1500.00     	406.40      	130.00      	0.00        	Open  	; 
+ 30              	28              	29              	2000.00     	304.80      	130.00      	0.00        	Open  	; 
+ 31              	29              	30              	1600.00     	304.80      	130.00      	0.00        	Open  	; 
+ 32              	30              	31              	150.00      	508.00      	130.00      	0.00        	Open  	; 
+ 33              	31              	32              	860.00      	406.40      	130.00      	0.00        	Open  	; 
+ 34              	32              	25              	950.00      	609.60      	130.00      	0.00        	Open  	; 
+
+[PUMPS]
+;ID              	Node1           	Node2           	Parameters
+
+[VALVES]
+;ID              	Node1           	Node2           	Diameter    	Type	Setting     	MinorLoss   
+
+[TAGS]
+
+[DEMANDS]
+;Junction        	Demand      	Pattern         	Category
+
+[STATUS]
+;ID              	Status/Setting
+
+[PATTERNS]
+;ID              	Multipliers
+
+[CURVES]
+;ID              	X-Value     	Y-Value
+
+[CONTROLS]
+
+
+
+[RULES]
+
+
+
+[ENERGY]
+ Global Efficiency  	75
+ Global Price       	0
+ Demand Charge      	0
+
+[EMITTERS]
+;Junction        	Coefficient
+
+[QUALITY]
+;Node            	InitQual
+
+[SOURCES]
+;Node            	Type        	Quality     	Pattern
+
+[REACTIONS]
+;Type     	Pipe/Tank       	Coefficient
+
+
+[REACTIONS]
+ Order Bulk            	1
+ Order Tank            	1
+ Order Wall            	1
+ Global Bulk           	0
+ Global Wall           	0
+ Limiting Potential    	0
+ Roughness Correlation 	0
+
+[MIXING]
+;Tank            	Model
+
+[TIMES]
+ Duration           	0:00 
+ Hydraulic Timestep 	1:00 
+ Quality Timestep   	0:05 
+ Pattern Timestep   	2:00 
+ Pattern Start      	0:00 
+ Report Timestep    	1:00 
+ Report Start       	0:00 
+ Start ClockTime    	12 am
+ Statistic          	NONE
+
+[REPORT]
+ Status             	Yes
+ Summary            	No
+ Page               	0
+
+[OPTIONS]
+ Units              	LPS
+ Headloss           	H-W
+ Specific Gravity   	1.0
+ Viscosity          	1.0
+ Trials             	40
+ Accuracy           	0.001
+ CHECKFREQ          	2
+ MAXCHECK           	10
+ DAMPLIMIT          	0
+ Unbalanced         	Continue 10
+ Pattern            	1
+ Demand Multiplier  	1.0
+ Demand Model       	PDA
+ Minimum Pressure   	5
+ Required Pressure  	20
+ Pressure Exponent  	0.5
+ Emitter Exponent   	0.5
+ Quality            	Chlorine mg/L
+ Diffusivity        	1.0
+ Tolerance          	0.01
+
+[COORDINATES]
+;Node            	X-Coord           	Y-Coord
+2               	6000.000          	2000.000          
+3               	6000.000          	4000.000          
+4               	7500.000          	4000.000          
+5               	9000.000          	4000.000          
+6               	10000.000         	4000.000          
+7               	10000.000         	6000.000          
+8               	10000.000         	8000.000          
+9               	10000.000         	10000.000         
+10              	9000.000          	10000.000         
+11              	9000.000          	11500.000         
+12              	9000.000          	13000.000         
+13              	7000.000          	13000.000         
+14              	8000.000          	10000.000         
+15              	7000.000          	10000.000         
+16              	6000.000          	10000.000         
+17              	6000.000          	8500.000          
+18              	6000.000          	7000.000          
+19              	6000.000          	5500.000          
+20              	4500.000          	4000.000          
+21              	4500.000          	2000.000          
+22              	4500.000          	0.000             
+23              	3000.000          	4000.000          
+24              	3000.000          	7000.000          
+25              	3000.000          	10000.000         
+26              	4000.000          	10000.000         
+27              	5000.000          	10000.000         
+28              	1500.000          	4000.000          
+29              	0.000             	4000.000          
+30              	0.000             	7000.000          
+31              	0.000             	10000.000         
+32              	1500.000          	10000.000         
+1               	8000.000          	0.000             
+
+[VERTICES]
+;Link            	X-Coord           	Y-Coord
+
+[LABELS]
+;X-Coord             Y-Coord             Label & Anchor Node
+
+[BACKDROP]
+  DIMENSIONS  	-500.000          	-650.000          	10500.000         	13650.000         
+ UNITS          	Meters
+ FILE           	
+ OFFSET         	0.00            	0.00            
+
+[END]
